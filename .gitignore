@@ -1,0 +1,10 @@
+.DS_Store
+.tempmediaStorage/
+scratch/
+verify_indices.py
+replace.py
+convert_image.py
+process_logos.py
+upscale_convert.py
+code_check.py
+*.py
